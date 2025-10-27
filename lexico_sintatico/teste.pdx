@@ -1,0 +1,48 @@
+¢ Este é um comentário de linha única
+
+!@ Este é um comentário de bloco
+que pode se estender por várias linhas @!
+
+int main() {
+¢ Testando declarações de variáveis e atribuições
+int idade = 25;
+float salario = 3500.50;
+string nome = "Kamen Rider";
+char letra = 'A';
+bool ativo = true;
+
+¢ Testando entrada e saída (read e write)
+read <= "Digite sua idade: ";
+write => "Sua idade é: ";
+
+¢ Testando condicionais (if/else) e operadores
+if (idade >= 18) {
+write => "Maior de idade";
+salario += 1000.00;
+} else {
+write => "Menor de idade";
+}
+
+¢ Testando repetição (for e while)
+int contador = 0;
+while (contador < 10) {
+contador++;
+}
+
+for (int i = 0; i < 5; i++) {
+int resultado = 1;
+resultado = resultado * 2;
+}
+
+¢ Testando operadores lógicos e aritméticos complexos
+if ((idade > 21) && (salario >= 3000)) {
+bool aprovado = true;
+}
+
+if (nome == "Admin" || idade >= 65) {
+float desconto = 0.20;
+float total = (salario + 100) * (1 - desconto);
+}
+
+return 0;
+}
